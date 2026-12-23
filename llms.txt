@@ -1,0 +1,18 @@
+# 杜医生的 WorkBuddy 技能库 · Dr. Du's WorkBuddy Skills
+
+> 35 个口腔临床 / 论文科研 / 学习病历 AI 技能（Skills），按三类组织：口腔临床与证据（10）、论文写作与科研（20）、学习与病历（5）。每个技能含 SKILL.md 与 agents/openai.yaml，附来源与许可映射。
+
+## 在线索引 / Live
+- [技能库索引页](https://dumengxiang.github.io/dental-skills/)
+
+## 可读文档 / Docs (raw, AI 可直接读取)
+- [README.md](https://raw.githubusercontent.com/DUMENGXIANG/dental-skills/master/README.md): 35 个技能清单、用途与来源
+- [SOURCES.md](https://raw.githubusercontent.com/DUMENGXIANG/dental-skills/master/SOURCES.md): 来源与许可映射
+
+## 技能目录 / Skill Categories
+- 01-口腔临床与证据 (10): yayi-dazi, clinical-evidence-reviewer, research-critic, dental-evidence-retriever, dental-paper-fetch, dental-statistical-forensics, dental-evidence-report-artifact, dental-content-creator, dental-author-disclosures, dental-image-generator
+- 02-论文写作与科研 (20): systematic-review, sample-size-power-calculator, method-writing, discussion-section-architect, abstract-trimmer, medical-translation, nsfc-grant-writer, cover-letter-generator, find-paper-references, conference-abstract-adaptor, poster-layout-planner, literature-review, paper-narrative, figure-composer, figure-style, scientific-visualization, pdf-explore, research-writing-skill, scientific-toolkit-skill, office-academic-skill
+- 03-学习与病历 (5): 解剖/病历相关技能，详见 README
+
+## 仓库 / Repository
+- https://github.com/DUMENGXIANG/dental-skills
